@@ -18,6 +18,12 @@ Changes prepared for SolidGroundUX 2.2 R2.
 - Preserved zero-second menu waits for actions that handle their own completion, and retained the existing 35-second Samba status display.
 - Updated Web Server and Web Content publishing defaults to use the current generated-documentation locations rather than the obsolete `solidgroundux-codex` path.
 
+### Fixed
+- **MySQL v0.4.2** now marks Configure Data Directory, Configure Network and Configure Memory complete after a fresh installation passes validation and the console confirms the running instance and data directory. Cancellation, dry runs and existing installations leave those indicators unchanged.
+- MySQL actions now treat No, Cancel and Back as normal returns. The console no longer reports a failure or starts a failure countdown on cancellation.
+- MySQL Service Management now uses the standard SGND menu and theme. The submenu shows live service and automatic startup values under a bold title and omits the duplicate build banner.
+- The Option prompt displays typed numbers, supports Backspace and waits for Enter. Q, q and Escape return immediately to the parent menu.
+
 ### Preserved
 - Kept existing saved documentation bundles, explicit publishing, and the existing Markdown generator and WCM HTML rendering pipeline. PDF generation remains outside the 2.2 R2 scope.
 
